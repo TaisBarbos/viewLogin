@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #005594; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+
+.login-card {
+    background-color: white;
+    padding: 45px 35px;
+    border-radius: 15px; 
+    width: 380px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.logo-box img {
+    width: 130px;
+    margin-bottom: 35px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; 
+}
+
+input {
+    padding: 15px;
+    background-color: #f7c794; 
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #555;
+    outline: none;
+}
+
+input::placeholder {
+    color: #888;
+}
+
+
+.btn-acessar {
+    margin-top: 15px;
+    padding: 10px 30px; 
+    background-color: #f7941e; 
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    align-self: center; 
+    transition: 0.3s;
+}
+
+.btn-acessar:hover {
+    background-color: #e68310;
+}
+
+.link-esqueci {
+    display: block;
+    margin-top: 20px;
+    color: #005594;
+    text-decoration: underline; 
+    font-size: 14px;
+}
+
+
+.rodape {
+    margin-top: 30px;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+    max-width: 90%;
+}
